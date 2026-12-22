@@ -4,7 +4,7 @@
 
 @theme{
     --color-primary: #31C5D8;
-     --color-primary-light: #4DBACD;
+    --color-primary-light: #4DBACD;
     --color-background: #172126;
     --color-secondary: #26343A;
     --color-tertiary: #31636D;
@@ -18,10 +18,23 @@
 
 @layer base{
     body{
-        @apply bg-background text-white/70;
+        @apply bg-background text-white/70 font-inter;
     }
 
     .nav__link{
         @apply hover:text-primary transition-colors duration-300 font-jetbrains;
     }
+}
+
+@keyframes gentle-bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.animate-gentle {
+    animation: gentle-bounce 3s ease-in-out infinite;
 }
