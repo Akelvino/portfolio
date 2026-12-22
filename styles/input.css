@@ -1,1 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
 @import "tailwindcss";
+
+@theme{
+    --color-primary: #31C5D8;
+     --color-primary-light: #4DBACD;
+    --color-background: #172126;
+    --color-secondary: #26343A;
+    --color-tertiary: #31636D;
+    --color-text: #31C5D8;
+    --color-muted: #C0C5C8;
+    --color-navbar: #1D292E;
+
+    --font-inter:"Inter", sans-serif;
+    --font-jetbrains:"JetBrains Mono", monospace;
+}
+
+@layer base{
+    body{
+        @apply bg-background text-white/70;
+    }
+
+    .nav__link{
+        @apply hover:text-primary transition-colors duration-300 font-jetbrains;
+    }
+}
