@@ -24,6 +24,10 @@
     .nav__link{
         @apply hover:text-primary transition-colors duration-300 font-jetbrains;
     }
+
+    .hero__icon{
+        @apply p-1 bg-navbar/70 border border-muted rounded-lg hover:border-primary transition-colors duration-300;
+    }
 }
 
 @keyframes gentle-bounce {
