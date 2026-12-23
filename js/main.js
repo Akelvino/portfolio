@@ -34,9 +34,9 @@ Navlink.forEach(link =>{
 const typingElement = document.getElementById('typing');
 
 const words = [
-    "a Network Engineer",
-    'an IT Support Technician',
-    'Software Developer',
+    "Network Engineering",
+    'IT Support',
+    'Software Development',
 ];
 
 let wordIndex = 0;
