@@ -28,6 +28,10 @@
     .hero__icon{
         @apply p-1 bg-navbar/70 border border-muted rounded-lg hover:border-primary transition-colors duration-300;
     }
+
+    .tech__skills{
+        @apply flex items-center justify-start gap-2;
+    }
 }
 
 @keyframes gentle-bounce {
