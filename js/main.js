@@ -76,7 +76,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 const sr = ScrollReveal({
   origin: 'bottom',
-  distance: '60px',
+  distance: '24px',
   duration: 3000,
   delay: 600,
   reset: true, 
