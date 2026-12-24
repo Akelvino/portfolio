@@ -18,7 +18,7 @@
           <img class="w-15 h-15 object-contain" src="./img/logo.webp" alt="">
         </div>
         <div id="navmenu"
-          class="absolute md:h-fit md:static md:w-auto bg-navbar/70 md:bg-transparent flex justify-center w-full h-screen top-0 z-20 border-l border-primary/50 md:border-none md:translate-x-0 translate-x-full transition-transform duration-700 ease-in-out">
+          class="absolute md:h-fit md:static md:w-auto bg-navbar md:bg-transparent flex justify-center w-full h-screen top-0 z-20 border-l border-primary/50 md:border-none md:translate-x-0 translate-x-full transition-transform duration-700 ease-in-out">
           <ul class="flex flex-col md:flex-row gap-8 md:gap-15 items-center justify-center">
             <li><a class="nav__link" href="#">Home</a></li>
             <li><a class="nav__link" href="#">About</a></li>
@@ -35,7 +35,7 @@
     <section
       class="hero relative top-10  min-h-screen w-full flex items-center max-w-5xl mx-auto px-6 md:px-0 mt-20 md:mt-0">
       <div class="flex flex-col md:flex-row justify-between md:items-center items-start max-w-5xl md:gap-10">
-        <div class="leading-relaxed w-full md:w-1/2">
+        <div class="header__content leading-relaxed w-full md:w-1/2">
           <span class="text-primary-light">$ who am I ?</span>
           <p class="text-lg my-5">I a'm</p>
           <h1 class="text-4xl text-white font-jetbrains">Kelvin Adamba</h1>
@@ -60,13 +60,13 @@
               <span class="hero__icon"><a href="mailto:kelvinadam0714@gmail.com?subject=Work%20With%20Kelvin"
                   target="_blank"><i class="ri-mail-fill hover:text-primary-light"></i></a></span>
               <span class="hero__icon"><a
-                  href="https://wa.me/254714101094?text=Hi%20Kelvin%2C%20I%20nice%20to%20chat%20with%20you.%20let's%20work%20together."
+                  href="https://wa.me/254714101094?text=Hi%20Kelvin%2C%20nice%20to%20catch%20up%20with%20you.%20let's%20work%20together."
                   target="_blank" rel="noopener noreferrer"><i
                     class="ri-whatsapp-fill hover:text-primary-light"></i></a></span>
             </div>
           </div>
         </div>
-        <div class="w-full md:w-1/2 flex md:justify-end">
+        <div class="header__img w-full md:w-1/2 flex md:justify-end">
           <img class="object-contain animate-gentle" src="./img/my_image.webp" alt="">
         </div>
       </div>
@@ -74,7 +74,7 @@
   </header>
 
   <section id="about">
-    <div class="py-16 md:py-20 md:max-w-4xl mx-auto px-5 md:px-0 ">
+    <div class="about__cont py-16 md:py-20 md:max-w-4xl mx-auto px-5 md:px-0 ">
       <span class="text-primary">~/about</span>
       <h6 class="mt-8 text-white text-4xl md:text-5xl font-semibold">About Me</h6>
       <div class="text-base py-10 md:py-5 space-y-5 md:text-2xl font-jetbrains w-full">
@@ -95,7 +95,7 @@
       <span class="text-primary">~/skills</span>
       <h3 class="mt-8 text-white text-4xl md:text-5xl font-semibold">Technical Skills</h3>
       <div class="max-w-full grid grid-cols-1 md:grid-cols-2 gap-5 mt-8">
-        <div class="bg-[#26343A] p-5 border border-primary rounded-2xl">
+        <div class="card__skills bg-[#26343A] p-5 border border-primary rounded-2xl">
           <div class="flex items-center justify-start gap-2">
             <div class="p-4 bg-navbar inline-block rounded-lg border border-primary">
               <i class="ri-network-fill text-primary-light text-3xl"></i>
@@ -127,7 +127,7 @@
             </div>
           </div>
         </div>
-        <div class="bg-[#26343A] p-5 border border-primary rounded-2xl">
+        <div class="card__skills bg-[#26343A] p-5 border border-primary rounded-2xl">
           <div class="flex items-center justify-start gap-2">
             <div class="p-4 bg-navbar inline-block rounded-lg border border-primary">
               <i class="ri-customer-service-fill text-primary-light text-3xl"></i>
@@ -159,7 +159,7 @@
             </div>
           </div>
         </div>
-        <div class="bg-[#26343A] p-5 border border-primary rounded-2xl">
+        <div class="card__skills bg-[#26343A] p-5 border border-primary rounded-2xl">
           <div class="flex items-center justify-start gap-2">
             <div class="p-4 bg-navbar inline-block rounded-lg border border-primary">
               <i class="ri-code-box-fill text-primary-light text-3xl"></i>
@@ -191,7 +191,7 @@
             </div>
           </div>
         </div>
-        <div class="bg-[#26343A] p-5 border border-primary rounded-2xl">
+        <div class="card__skills bg-[#26343A] p-5 border border-primary rounded-2xl">
           <div class="flex items-center justify-start gap-2">
             <div class="p-4 bg-navbar inline-block rounded-lg border border-primary">
               <i class="ri-shield-keyhole-fill text-primary-light text-3xl"></i>
@@ -232,7 +232,7 @@
       <span class="text-primary">~/experience</span>
       <h6 class="mt-8 text-white text-4xl md:text-5xl font-semibold">Professional Experience</h6>
       <div class="flex flex-col md:flex-row md:gap-8">
-        <div class="mt-10 space-y-10 md:w-1/2 w-full">
+        <div class="exp__left mt-10 space-y-10 md:w-1/2 w-full">
           <div class="grid grid-cols-[24px_1fr] md:grid-cols-[180px_40px_1fr] gap-x-4 md:gap-x-10 items-start">
             <div class="col-start-2 md:col-start-1 md:text-right mb-2 md:mb-0 min-w-0">
               <p class="font-mono text-sm text-primary-light">April 2025 - May 2026</p>
@@ -340,7 +340,7 @@
           </div>
         </div>
 
-      <div class="w-full md:w-1/2 md:py-10 md:border-l md:pl-5 border-white/20">
+      <div class="exp__right w-full md:w-1/2 md:py-10 md:border-l md:pl-5 border-white/20">
         <h3 class="text-white font-semibold text-2xl my-10 md:my-0">Education & Certifications</h3>
         <div class="md:mt-10 flex flex-col gap-8 md:gap-10">
           <div class="flex justify-between items-center border-b border-primary/20">
@@ -432,12 +432,13 @@
       </div>
       <div class="border-t mt-5 w-full border-primary/20">
         <div class="pt-3">
-          <p class="font-jetbrains md:text-center text-sm text-white">&copy; <span id="year"></span> Kelvin Adamba. All rights reserved.</p>
+          <p class="font-jetbrains text-center text-sm text-white">&copy; <span id="year"></span> Kelvin Adamba. All rights reserved.</p>
         </div>
       </div>
     </div>
   </footer>
 
+  <script src="./js/scrollreveal.min.js"></script>
   <script src="./js/main.js"></script>
 </body>
 

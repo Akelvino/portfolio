@@ -73,3 +73,21 @@ function typeEffect() {
 typeEffect();
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+const sr = ScrollReveal({
+  origin: 'bottom',
+  distance: '60px',
+  duration: 3000,
+  delay: 600,
+  reset: true, 
+});
+
+// Reusable effect classes
+sr.reveal('.header__content');
+sr.reveal('.header__img', {origin:'right', distance:'100px'});
+sr.reveal('.hero__icon', {delay:600, distance:'100px', interval:100});
+sr.reveal('.about__cont');
+sr.reveal('.card__skills',{delay:600, distance:'100px', interval:100});
+sr.reveal('.exp__left',{origin:'left'});
+sr.reveal('.exp__right',{origin:'right'});
+
