@@ -26,7 +26,7 @@
     }
 
     .hero__icon{
-        @apply p-1 bg-navbar/70 border border-muted rounded-lg hover:border-primary transition-colors duration-300;
+        @apply w-10 h-10 p-1 flex justify-center items-center bg-navbar/70 border cursor-pointer border-muted rounded-lg hover:border-primary transition-colors duration-300;
     }
 
     .tech__skills{
