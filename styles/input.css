@@ -18,7 +18,7 @@
 
 @layer base{
     body{
-        @apply bg-background text-white/70 font-inter;
+        @apply bg-background text-white/70 font-inter overflow-x-hidden;
     }
 
     .nav__link{
