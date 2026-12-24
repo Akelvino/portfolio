@@ -216,6 +216,9 @@
   .top-0 {
     top: 0px;
   }
+  .top-1 {
+    top: var(--spacing);
+  }
   .top-10 {
     top: calc(var(--spacing) * 10);
   }
@@ -234,6 +237,15 @@
   .z-50 {
     z-index: 50;
   }
+  .col-start-1 {
+    grid-column-start: 1;
+  }
+  .col-start-2 {
+    grid-column-start: 2;
+  }
+  .row-span-2 {
+    grid-row: span 2 / span 2;
+  }
   .mx-auto {
     margin-inline: auto;
   }
@@ -245,6 +257,9 @@
   }
   .mt-0 {
     margin-top: 0px;
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
   }
   .mt-3 {
     margin-top: calc(var(--spacing) * 3);
@@ -266,6 +281,9 @@
   }
   .mt-20 {
     margin-top: calc(var(--spacing) * 20);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
   }
   .mb-4 {
     margin-bottom: calc(var(--spacing) * 4);
@@ -312,6 +330,9 @@
   .w-1\.5 {
     width: calc(var(--spacing) * 1.5);
   }
+  .w-1\/2 {
+    width: calc(1 / 2 * 100%);
+  }
   .w-2 {
     width: calc(var(--spacing) * 2);
   }
@@ -336,6 +357,12 @@
   .max-w-full {
     max-width: 100%;
   }
+  .min-w-0 {
+    min-width: 0px;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
   .translate-x-full {
     --tw-translate-x: 100%;
     translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -348,6 +375,9 @@
   }
   .grid-cols-1 {
     grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+  .grid-cols-\[24px_1fr\] {
+    grid-template-columns: 24px 1fr;
   }
   .grid-cols-\[180px_40px_1fr\] {
     grid-template-columns: 180px 40px 1fr;
@@ -402,6 +432,17 @@
     --tw-space-y-reverse: 0;
     margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
     margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  :where(.space-y-10 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 10) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 10) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .gap-x-4 {
+    column-gap: calc(var(--spacing) * 4);
+  }
+  .self-stretch {
+    align-self: stretch;
   }
   .overflow-hidden {
     overflow: hidden;
@@ -548,6 +589,9 @@
   .py-16 {
     padding-block: calc(var(--spacing) * 16);
   }
+  .pb-6 {
+    padding-bottom: calc(var(--spacing) * 6);
+  }
   .pb-10 {
     padding-bottom: calc(var(--spacing) * 10);
   }
@@ -603,6 +647,9 @@
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
   }
+  .break-words {
+    overflow-wrap: break-word;
+  }
   .text-black {
     color: var(--color-black);
   }
@@ -655,6 +702,18 @@
     .md\:static {
       position: static;
     }
+    .md\:col-start-1 {
+      grid-column-start: 1;
+    }
+    .md\:col-start-2 {
+      grid-column-start: 2;
+    }
+    .md\:col-start-3 {
+      grid-column-start: 3;
+    }
+    .md\:row-span-1 {
+      grid-row: span 1 / span 1;
+    }
     .md\:my-0 {
       margin-block: 0px;
     }
@@ -663,6 +722,9 @@
     }
     .md\:mt-10 {
       margin-top: calc(var(--spacing) * 10);
+    }
+    .md\:mb-0 {
+      margin-bottom: 0px;
     }
     .md\:hidden {
       display: none;
@@ -689,6 +751,9 @@
     .md\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+    .md\:grid-cols-\[180px_40px_1fr\] {
+      grid-template-columns: 180px 40px 1fr;
+    }
     .md\:flex-row {
       flex-direction: row;
     }
@@ -698,11 +763,17 @@
     .md\:justify-end {
       justify-content: flex-end;
     }
+    .md\:gap-8 {
+      gap: calc(var(--spacing) * 8);
+    }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);
     }
     .md\:gap-15 {
       gap: calc(var(--spacing) * 15);
+    }
+    .md\:gap-x-10 {
+      column-gap: calc(var(--spacing) * 10);
     }
     .md\:border-l {
       border-left-style: var(--tw-border-style);
@@ -733,8 +804,17 @@
     .md\:py-20 {
       padding-block: calc(var(--spacing) * 20);
     }
+    .md\:pb-10 {
+      padding-bottom: calc(var(--spacing) * 10);
+    }
+    .md\:pb-12 {
+      padding-bottom: calc(var(--spacing) * 12);
+    }
     .md\:pl-5 {
       padding-left: calc(var(--spacing) * 5);
+    }
+    .md\:text-right {
+      text-align: right;
     }
     .md\:text-2xl {
       font-size: var(--text-2xl);
@@ -748,7 +828,6 @@
 }
 @layer base {
   body {
-    overflow-x: hidden;
     background-color: var(--color-background);
     font-family: var(--font-inter);
     color: color-mix(in srgb, #fff 70%, transparent);
